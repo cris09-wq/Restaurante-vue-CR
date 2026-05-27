@@ -663,6 +663,47 @@ body {
   font-weight: bold;
 }
 
+@media (max-width: 768px){
+  .hero-header{
+    height: 250px;
+  }
+
+  .hero-content h1{
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+  }
+
+  .drawer{
+    width: 100%;
+    right: -100%;
+  }
+
+  .menu-grid{
+    grid-template-columns: 1fr;
+    margin: 30px auto;
+  }
+}
+
+@media (max-width: 500px){
+  .category-pills {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px;
+    justify-content: flex-start;
+  }
+
+  .category-pills button{
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 400px){
+  .ticket{
+    width: 90%;
+    padding: 20px;
+  }
+}
 @media print {
   body * {
     visibility: hidden;
